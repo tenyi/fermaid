@@ -674,8 +674,8 @@ pub(crate) fn render_xychart(db: &XyChartDb, input: &Input<'_>) -> Result<Output
                 (bar as f64 - (bars as f64 - 1.0) / 2.0) * thickness - (thickness - gap) / 2.0;
             bar += 1;
             let mut rects = String::new();
-            for i in 0..n {
-                let Some(value) = plot.data.entries[i].1.and_then(finite) else {
+            for (i, entry) in plot.data.entries.iter().take(n).enumerate() {
+                let Some(value) = entry.1.and_then(finite) else {
                     continue;
                 };
                 let c = axis.place(i, n);

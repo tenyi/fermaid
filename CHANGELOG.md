@@ -3,6 +3,10 @@
 All notable changes are recorded here. fermaid follows [Semantic Versioning](https://semver.org);
 before 1.0, a minor version may break the API.
 
+## 0.5.2 - 2026-12-08
+
+- Update the `usvg` dev dependency to 0.50 and update `Cargo.lock` dependencies.
+
 ## 0.5.1 - 2026-10-29
 
 - Fix builds with default features disabled.
